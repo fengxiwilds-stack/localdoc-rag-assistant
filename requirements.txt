@@ -1,0 +1,8 @@
+llama-index
+llama-index-llms-deepseek
+llama-index-embeddings-huggingface
+sentence-transformers
+streamlit
+python-dotenv
+pypdf
+pandas

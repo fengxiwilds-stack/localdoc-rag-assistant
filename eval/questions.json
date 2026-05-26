@@ -1,0 +1,18 @@
+[
+  {
+    "question": "RAG 是什么？",
+    "expected_keywords": ["检索增强生成", "Retrieval-Augmented Generation"]
+  },
+  {
+    "question": "为什么普通大语言模型回答本地文档问题时可能会出错？",
+    "expected_keywords": ["本地文档", "编造", "幻觉"]
+  },
+  {
+    "question": "RAG 通常包含哪些阶段？",
+    "expected_keywords": ["Loading", "Indexing", "Storing", "Querying", "Evaluation"]
+  },
+  {
+    "question": "LocalDoc RAG Assistant 的目标是什么？",
+    "expected_keywords": ["本地", "知识库", "PDF", "TXT", "Markdown"]
+  }
+]

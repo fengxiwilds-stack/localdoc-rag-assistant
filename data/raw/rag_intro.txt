@@ -1,0 +1,15 @@
+RAG 是 Retrieval-Augmented Generation 的缩写，中文通常叫检索增强生成。
+
+普通大语言模型只能根据训练时学到的知识回答问题，无法天然知道用户本地文档里的内容。如果直接让模型回答私有文档相关问题，模型可能会编造答案。
+
+RAG 的核心思想是：先从本地知识库中检索出和用户问题相关的文本片段，再把这些片段作为上下文交给大语言模型生成回答。
+
+一个基础 RAG 系统通常包含五个阶段：Loading、Indexing、Storing、Querying、Evaluation。
+
+Loading 阶段负责读取文档。
+Indexing 阶段负责把文档切分成文本块，并生成向量。
+Storing 阶段负责保存索引，避免重复处理。
+Querying 阶段负责根据用户问题检索相关片段并生成回答。
+Evaluation 阶段负责测试系统回答质量。
+
+本项目 LocalDoc RAG Assistant 的目标是把本地 PDF、TXT、Markdown 文档转化为可以查询的 AI 知识库。
